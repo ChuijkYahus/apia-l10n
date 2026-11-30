@@ -1,6 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.5.2
+Date: 30-11-2026
+  Balancing:
+    - The biosynthesizer now has input-output liquid ports.
+---------------------------------------------------------------------------------------------------
 Version: 0.5.1
-Date: 12-10-2026
+Date: 15-10-2026
   Compatibility:
     - The dependency entry for the orbital-cannon mod has been removed, but it remains compatible.
   Bugfixes:

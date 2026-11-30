@@ -275,7 +275,7 @@ data:extend(
         always_draw_covers = false,
         enable_working_visualisations = { "input-pipe" },
         volume = 1000,
-        pipe_connections = {{ flow_direction="input", direction = defines.direction.south, position = {-1, 2} }}
+        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.south, position = {-1, 2} }}
       },
       {
         production_type = "input",
@@ -284,7 +284,7 @@ data:extend(
         always_draw_covers = false,
         enable_working_visualisations = { "input-pipe" },
         volume = 1000,
-        pipe_connections = {{ flow_direction="input", direction = defines.direction.south, position = {1, 2} }}
+        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.south, position = {1, 2} }}
       },
       {
         production_type = "input",
@@ -293,7 +293,7 @@ data:extend(
         always_draw_covers = false,
         enable_working_visualisations = { "input-pipe" },
         volume = 100,
-        pipe_connections = {{ flow_direction="input", direction = defines.direction.north, position = {-1, -2} }}
+        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.north, position = {-1, -2} }}
       },
       {
         production_type = "input",
@@ -303,7 +303,7 @@ data:extend(
         always_draw_covers = false,
         enable_working_visualisations = { "input-pipe" },
         volume = 100,
-        pipe_connections = {{ flow_direction="input", direction = defines.direction.north, position = {1, -2} }}
+        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.north, position = {1, -2} }}
       },
 	  {
         production_type = "output",
@@ -313,7 +313,7 @@ data:extend(
         always_draw_covers = false,
         enable_working_visualisations = { "output-pipe" },
         volume = 1000,
-        pipe_connections = {{ flow_direction="output", direction = defines.direction.west, position = {-2, 1} }}
+        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.west, position = {-2, 1} }}
       },
       {
         production_type = "output",
@@ -322,7 +322,7 @@ data:extend(
         always_draw_covers = false,
         enable_working_visualisations = { "output-pipe" },
         volume = 1000,
-        pipe_connections = {{ flow_direction="output", direction = defines.direction.east, position = {2, 1} }}
+        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.east, position = {2, 1} }}
       },
       {
         production_type = "output",
@@ -331,7 +331,7 @@ data:extend(
         always_draw_covers = false,
         enable_working_visualisations = { "output-pipe" },
         volume = 100,
-        pipe_connections = {{ flow_direction="output", direction = defines.direction.west, position = {-2, -1} }}
+        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.west, position = {-2, -1} }}
       },
       {
         production_type = "output",
@@ -341,7 +341,7 @@ data:extend(
         always_draw_covers = false,
         enable_working_visualisations = { "output-pipe" },
         volume = 100,
-        pipe_connections = {{ flow_direction="output", direction = defines.direction.east, position = {2, -1} }}
+        pipe_connections = {{ flow_direction="input-output", direction = defines.direction.east, position = {2, -1} }}
       }
     },
     fluid_boxes_off_when_no_fluid_recipe = true,
